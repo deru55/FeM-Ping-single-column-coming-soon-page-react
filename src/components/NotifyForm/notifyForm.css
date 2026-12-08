@@ -1,0 +1,73 @@
+.form {
+  --_field-state-color: var(--bc-subtle); /* --_field-color */
+  --_field-padding-x: var(--space-8);
+
+  margin-top: var(--space-8);
+
+  display: grid;
+  align-items: start;
+  gap: var(--space-3);
+}
+
+.form__field--error {
+  --_field-state-color: var(--fc-error);
+}
+.form__field--error .form__error-msg {
+  visibility: visible;
+}
+
+.form__input,
+.form__submit-btn {
+  width: 100%;
+  padding: var(--space-3) var(--_field-padding-x);
+
+  font-size: var(--_fs-sm); /* !fix */
+
+  border: 1px solid var(--_border-color);
+  border-radius: var(--radius-full);
+}
+
+.form__input {
+  --_border-color: var(--_field-state-color);
+}
+.form__input::placeholder {
+  color: var(--_field-state-color);
+}
+.form__input:focus-visible,
+.form__submit-btn:focus-visible,
+.social-list__link:focus-visible {
+  outline: 2px solid var(--bg-accent);
+  outline-offset: 3px;
+}
+
+.form__error-msg {
+  min-height: 1.5em;
+  visibility: hidden;
+  margin-top: var(--space-2);
+
+  font-size: var(--fs-caption);
+  font-style: italic;
+  color: var(--fc-error);
+}
+
+.form__submit-btn,
+.social-list__link {
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.form__submit-btn {
+  --_border-color: transparent;
+
+  color: var(--fc-inverse);
+  font-weight: var(--fw-emphasis);
+
+  cursor: pointer;
+  background-color: var(--bg-accent);
+  box-shadow: var(--shadow);
+}
+.form__submit-btn:hover {
+  background-color: var(--bg-accent-hover);
+}

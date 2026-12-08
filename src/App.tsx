@@ -1,5 +1,6 @@
 import NotifyForm from "./components/NotifyForm/NotifyForm";
 import logo from "./assets/images/logo.svg";
+import dashboard from "./assets/images/illustration-dashboard.png";
 
 import "./App.css";
 
@@ -40,7 +41,7 @@ function App() {
         </section>
 
         <section className="dashboard">
-          <img src="./images/illustration-dashboard.png" alt="" className="dashboard__image" />
+          <img src={dashboard} alt="" className="dashboard__image" />
         </section>
       </main>
 

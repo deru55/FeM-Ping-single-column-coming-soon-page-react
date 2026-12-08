@@ -1,0 +1,139 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+img,
+picture,
+svg,
+video,
+canvas {
+  max-width: 100%;
+  height: auto;
+
+  display: block;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  text-wrap: balance;
+}
+
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+:root {
+  --_ff-primary: "Libre Franklin", sans-serif;
+
+  --_fs-3xs: 0.625rem; /* (10px - etiquetas muy pequeñas o badges) */
+  --_fs-2xs: 0.6875rem; /* (11px - ideal para mensajes de error y términos) */
+  --_fs-xs: 0.8125rem; /* (13px) */
+  --_fs-sm: 0.875rem; /*  (14px - textos secundarios) */
+  --_fs-base: 1rem; /*  (16px - texto del cuerpo) */
+  --_fs-lg: 1.125rem; /*  (18px) */
+  --_fs-xl: 1.25rem; /*  (20px - subtítulos) */
+  --_fs-2xl: 1.5rem; /*  (24px - títulos pequeños) */
+  --_fs-3xl: 1.875rem; /*  (30px) */
+  --_fs-4xl: 2.25rem; /*  (36px - títulos grandes) */
+  --_fs-5xl: 3rem; /* 48px - títulos hero / destacados */
+  --_fs-6xl: 3.5rem; /* 56px - título FAQs en desktop (o 3.75rem = 60px) */
+  --_fs-7xl: 4.5rem; /* 72px - display grande */
+
+  --_fw-light: 300;
+  /* --_fw-regular: 400;
+  --_fw-medium: 500; */
+  --_fw-semibold: 600;
+  --_fw-bold: 700;
+
+  --_white: #ffffff;
+  --_blue-200: hsl(223, 100%, 88%);
+  --_blue-300: hsl(223, 100%, 78%);
+  --_blue-500: hsl(223, 87%, 63%);
+  --_blue-950: hsl(209, 33%, 12%);
+  --_red-400: hsl(354, 100%, 66%);
+  --_gray-400: hsl(0, 0%, 59%);
+
+  /* Tipografía aplicada */
+  --ff-body: var(--_ff-primary);
+  /* --fs-body: var(--_fs-sm); */
+  --fs-body: clamp(var(--_fs-sm), 0.743rem + 0.563vw, var(--_fs-xl));
+  --fs-title: clamp(var(--_fs-2xl), 0.972rem + 2.254vw, var(--_fs-5xl));
+  --fs-caption: var(--_fs-2xs);
+  --fw-subtle: var(--_fw-light);
+  --fw-emphasis: var(--_fw-semibold);
+  --fw-strong: var(--_fw-bold);
+
+  /* Textos e iconos */
+  --fc-primary: var(--_blue-950);
+  --fc-secondary: var(--_gray-400);
+  --fc-inverse: var(--_white);
+  --fc-accent: var(--_blue-500);
+  --fc-error: var(--_red-400);
+
+  /* Fondos */
+  --bg-page: var(--_white);
+  --bg-accent: var(--_blue-500);
+  --bg-accent-hover: var(--_blue-300);
+
+  /* Bordes */
+  --bc-subtle: var(--_blue-200);
+  /* --bc-error: var(--_red-400); */
+
+  --shadow: 0 10px 20px 0 var(--_blue-200);
+
+  --space-1: 0.25rem; /*  (4px) */
+  --space-2: 0.5rem; /*  (8px) */
+  --space-3: 0.75rem; /*  (12px) */
+  --space-4: 1rem; /*  (16px) — El tamaño base estándar */
+  --space-5: 1.25rem; /*  (20px) */
+  --space-6: 1.5rem; /*  (24px) */
+  --space-8: 2rem; /*  (32px) */
+  --space-10: 2.5rem; /* 40px */
+  --space-12: 3rem; /* 48px */
+  --space-16: 4rem; /* 64px */
+  --space-20: 5rem; /* 80px */
+  --space-24: 6rem; /* 96px */
+  --space-32: 8rem; /* 128px */
+
+  --radius-none: 0px;
+  --radius-sm: 0.25rem; /* (4px - botones pequeños) */
+  --radius-md: 0.375rem; /* (6px) */
+  --radius-lg: 0.5rem; /* (8px - tarjetas/cards estándar) */
+  --radius-full: 9999px; /* (Para botones completamente redondeados o avatares circulares) */
+}
+
+body {
+  height: 100dvh;
+  padding: var(--space-6);
+  overflow: hidden;
+
+  font-family: var(--ff-body);
+  font-size: var(--fs-body);
+  font-weight: var(--fw-subtle);
+  color: var(--fc-primary);
+  text-align: center;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+
+  background-color: var(--bg-page);
+}
+
+#root {
+  max-width: 42rem;
+  height: 100%;
+  margin-inline: auto;
+
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+}
